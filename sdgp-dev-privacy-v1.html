@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Tech Realm Development Privacy Policy</title>
+  <style>
+    :root { color: #182537; background: #f6f4fa; font: 100%/1.65 Inter, system-ui, sans-serif; }
+    body { margin: 0; padding: clamp(.75rem, 4vw, 3rem); }
+    main { max-width: 48rem; margin: auto; padding: clamp(1rem, 5vw, 3.25rem);
+      background: #fff; border: 1px solid #cbd6e1; border-radius: .8rem; }
+    h1, h2 { color: #29213b; line-height: 1.22; }
+    h1 { font-size: clamp(1.85rem, 5vw, 2.85rem); margin: 0 0 1.1rem; }
+    h2 { font-size: 1.3rem; margin: 1.9rem 0 .6rem; }
+    p { margin: .65rem 0; }
+    .review { background: #fff4d6; border-inline-start: .28rem solid #946100; padding: .75rem 1rem; }
+    mark { background: #fff1c3; color: inherit; }
+    code, a, td { overflow-wrap: anywhere; }
+    a { color: #57329a; text-underline-offset: .17em; }
+    a:focus-visible { outline: 2px solid #57329a; outline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; margin-bottom: 1.5rem; }
+    [aria-current] { font-weight: 700; }
+    table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: .6rem; border: 1px solid #cbd6e1; }
+    th { background: #f0eafa; }
+    @media print {
+      :root { color: #000; background: #fff; }
+      body, main { padding: 0; border: 0; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Legal centre"><a href="index.html">Legal centre</a> <a href="sdgp-dev-terms-v1.html">Terms</a> <a href="sdgp-dev-privacy-v1.html" aria-current="page">Privacy</a></nav>
+    <h1>Tech Realm Development Privacy Policy</h1>
+      <p>Version: <code>sdgp-dev-privacy-v1</code>. Publication URL: <a href="https://sethuli-tinara.github.io/tech-realm-dev-policies/sdgp-dev-privacy-v1.html">sdgp-dev-privacy-v1.html</a>. Effective date and publication date: 27 November 2026 (UTC). Project operator: Tech Realm SDGP CS29 Group 14. Project contact: <a href="mailto:inquiries@techrealm.com">inquiries@techrealm.com</a>.</p>
+      <h2>1. Scope</h2>
+      <p>Tech Realm is an academic SDGP project under active development. This notice covers invited adults aged 18 or older using approved test accounts and fictional Sir ALDRIC scenarios in the restricted development environment in Sri Lanka. Feedback is used for academic evaluation and project improvement. Access by the project is limited to authorized project team members. Account information used for sign-in can identify the tester even when the conversation is fictional. Keep real student records, third-party information and credentials out of chat, sample profiles and feedback.</p>
+      <h2>2. What the development system handles</h2>
+      <table aria-label="Development data handling"><thead><tr><th scope="col">Activity</th><th scope="col">What is handled and why</th></tr></thead><tbody><tr><td>Firebase authentication</td><td>Firebase and the selected sign-in provider handle credentials and sign-in. Express verifies Firebase ID tokens to identify the test account. PostgreSQL stores application identity records rather than account passwords.</td></tr><tr><td>PostgreSQL accounts and onboarding</td><td>The backend can store the Firebase UID, an internal account ID, email, display name, verification and account status, student roles and profile information. These support identity linking and access checks. It can record policy type, version, acceptance time and any recorded revocation so the backend can verify current acceptance.</td></tr><tr><td>Offline Sir ALDRIC</td><td>In-memory session state includes fictional messages, extracted facts and synthetic recommendations, linked to the authorized account for isolation. Sessions expire after 30 minutes, and restarting the backend clears its local conversation memory. Persistent conversation and learner-profile storage for ALDRIC is disabled.</td></tr><tr><td>Operations</td><td>Backend request logs use request IDs, HTTP methods, status and timing, with selected security outcomes. Review browser session settings, infrastructure logs, screenshots, exports and backups separately because their lifetimes can differ from the app&#x27;s conversation memory.</td></tr></tbody></table>
+      <p><a href="https://firebase.google.com/docs/auth">Firebase Authentication documentation</a></p>
+      <h2>3. Google Gemini and future processing</h2>
+      <p>The software includes a Google Gemini integration. The offline ALDRIC test keeps live Gemini disabled, so this workflow does not send conversation prompts to Gemini. Firebase authentication still contacts the configured identity service. The current Express and PostgreSQL setup runs locally. Firebase processing regions and backup retention are unverified. Before a separate live AI test or future learner rollout, the team must review provider terms, applicable account tier, locations, permitted inputs and handling of prompts and outputs. Onboarding acceptance for these documents does not authorize a future persistent AI storage feature. Review that processing separately before activation. <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a></p>
+      <h2>4. Retention, correction and deletion</h2>
+      <p>Conversation expiry applies to local ALDRIC memory. The project aims to clean up Firebase and PostgreSQL test-account records and operational data within 30 days after the test cycle ends, subject to verified deletion capabilities. The authorized project database administrator is responsible for consent records. The target for retaining these records is 90 days after the development testing cycle ends, subject to applicable requirements and verified deletion capabilities. Backup retention is unverified and remains separate. To request access, a correction or deletion, contact <a href="mailto:inquiries@techrealm.com">inquiries@techrealm.com</a>. The SDGP group leader monitors the inbox and reviews privacy requests manually, with support from authorized project team members. The reviewer verifies the requester&#x27;s identity, and explains what can be removed and what may remain in backups or restricted records. A deletion request or browser sign-out does not itself erase records across Firebase, PostgreSQL and backups. Automated account erasure across services is unavailable. The optional application deletion form is disabled for this test. The team will explain what it can verify and complete when it responds to a request.</p>
+  </main>
+</body>
+</html>
