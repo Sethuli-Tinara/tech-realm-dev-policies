@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Tech Realm development privacy notice for a proposed live Gemini test</title>
+  <style>
+    :root { color: #182537; background: #f6f4fa; font: 100%/1.65 Inter, system-ui, sans-serif; }
+    body { margin: 0; padding: clamp(.75rem, 4vw, 3rem); }
+    main { max-width: 48rem; margin: auto; padding: clamp(1rem, 5vw, 3.25rem);
+      background: #fff; border: 1px solid #cbd6e1; border-radius: .8rem; }
+    h1, h2 { color: #29213b; line-height: 1.22; }
+    h1 { font-size: clamp(1.85rem, 5vw, 2.85rem); margin: 0 0 1.1rem; }
+    h2 { font-size: 1.3rem; margin: 1.9rem 0 .6rem; }
+    p { margin: .65rem 0; }
+    .review { background: #fff4d6; border-inline-start: .28rem solid #946100; padding: .75rem 1rem; }
+    mark { background: #fff1c3; color: inherit; }
+    code, a, td { overflow-wrap: anywhere; }
+    a { color: #57329a; text-underline-offset: .17em; }
+    a:focus-visible { outline: 2px solid #57329a; outline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; margin-bottom: 1.5rem; }
+    [aria-current] { font-weight: 700; }
+    table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: .6rem; border: 1px solid #cbd6e1; }
+    th { background: #f0eafa; }
+    @media print {
+      :root { color: #000; background: #fff; }
+      body, main { padding: 0; border: 0; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Development policies"><a href="sdgp-dev-terms-v2.html">Development Terms</a><a href="sdgp-dev-privacy-v2.html">Development Privacy Notice</a></nav>
+    <h1>Tech Realm development privacy notice for a proposed live Gemini test</h1>
+    <p>Version <code>sdgp-dev-privacy-v2</code>. Operator is Tech Realm SDGP CS29 Group 14. Contact inquiries@techrealm.com. The group leader reviews requests with authorized team members. Approved for the restricted development test. Effective and publication date: 30 November 2026 (UTC). Permanent address: https://sethuli-tinara.github.io/tech-realm-dev-policies/sdgp-dev-privacy-v2.html.</p>
+    <h2>Current setup</h2>
+    <p>Firebase handles sign-in. The restricted local PostgreSQL application records identity, onboarding and policy acceptance. The local ALDRIC API currently uses its offline provider and keeps conversations, fictional profile evidence and recommendations in process memory for up to 30 minutes. Persistent ALDRIC storage and live Gemini are disabled. This notice concerns invited adult testers using fictional prompts only.</p>
+    <h2>Proposed live test</h2>
+    <p>If separately approved, Express would send the latest fictional message, bounded recent chat history, selected validated fictional learner facts, service instructions and any relevant synthetic catalogue excerpts to the configured Google Gemini Developer API model. Editing a message or regenerating a reply can send the relevant fictional conversation prefix and the edited or original prompt again. Recommendation generation can send selected fictional profile signals and excerpts. The embedding service can receive a query made from canonical synthetic catalogue labels in chat, and synthetic catalogue and career-evidence queries during recommendation generation. Google receives these requests and generates or embeds content. The API key is used for server-to-provider authentication. Request content excludes Firebase ID tokens and PostgreSQL credentials.</p>
+    <p>The proposed generation model is <code>gemini-3.5-flash-lite</code>. Google lists free-tier standard input and output for this model. The project owner must verify that this project's active quota and billing configuration support the free tier before activation. Google processing locations and applicable provider retention remain unverified. Google describes different data-use terms for unpaid and paid services and some regions. For unpaid services, its terms describe product improvement use and possible human review of inputs and outputs. Keep all requests fictional. The project makes no promise about Google's deletion or retention of individual requests. Backup retention is unverified. <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a> · <a href="https://ai.google.dev/gemini-api/docs/pricing/">Gemini API pricing</a></p>
+    <h2>Requests and cleanup</h2>
+    <p>Use the project inbox for account access, correction or deletion requests. The project targets cleanup of test-account and operational data within 30 days after the development test cycle, subject to verified deletion capabilities. The authorized database administrator owns consent records and their 90-day retention target, subject to applicable requirements and verified deletion capabilities. The local service cannot promise automatic or complete deletion across Firebase, PostgreSQL, backups and Google. The upcoming live test stays disabled until the team confirms these disclosures and testers explicitly accept the newly published policy pair.</p>
+  </main>
+</body>
+</html>
